@@ -111,10 +111,9 @@ mentoring, and software engineering projects.
 </div>
 
 ---
-
 ## 06 / THE ARCHIVE
 
-[![DARZ HISTORY](https://img.shields.io/badge/DARZ_HISTORY-Project_Archive-161B22?style=for-the-badge&logo=github&logoColor=F59E0B)](https://github.com/darz-history)
+### [DARZ HISTORY ↗](https://github.com/darz-history)
 
 A collection of earlier experiments, academic projects,
 discontinued ideas, and milestones from my development journey.
@@ -122,7 +121,7 @@ discontinued ideas, and milestones from my development journey.
 Not everything I build becomes a finished product, but
 everything I build contributes to what I learn.
 
----
+[![Explore Archive](https://img.shields.io/badge/Explore_the_Archive-161B22?style=for-the-badge&logo=github&logoColor=F59E0B)](https://github.com/darz-history)
 
 <div align="center">
 
