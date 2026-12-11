@@ -29,7 +29,7 @@ interests   : Systems Programming, Backend, AI
               and Developer Tooling
 community   : Ingenium Society
 environment : macOS / Linux
-editor      : Neovim
+editor      : Neovim / Zed
 status      : Learning & Building
 
 ❯ _
@@ -106,11 +106,14 @@ mentoring, and software engineering projects.
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=haidaralif-24&show_icons=true&hide_border=true&bg_color=0D1117&title_color=F59E0B&icon_color=F59E0B&text_color=C9D1D9)
+<img src="./github-metrics.svg" alt="GitHub activity, contribution calendar and language metrics" width="480" />
+
+<sub>Updated daily via GitHub Actions · Powered by <a href="https://github.com/lowlighter/metrics">Metrics</a></sub>
 
 </div>
 
 ---
+
 ## 06 / THE ARCHIVE
 
 ### [DARZ HISTORY ↗](https://github.com/darz-history)
