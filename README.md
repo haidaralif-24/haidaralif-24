@@ -83,6 +83,7 @@ real problems for both developers and everyday users.
 ![Neovim](https://img.shields.io/badge/Neovim-161B22?style=for-the-badge&logo=neovim&logoColor=F59E0B)
 ![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F59E0B)
 ![Zsh](https://img.shields.io/badge/Zsh-161B22?style=for-the-badge&logo=gnubash&logoColor=F59E0B)
+![Zed](https://img.shields.io/badge/Zed-161B22?style=for-the-badge&logo=zedindustries&logoColor=F59E0B)
 
 ---
 
