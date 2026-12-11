@@ -1,0 +1,52 @@
+name: DARZ Metrics
+
+on:
+  schedule:
+    - cron: "17 17 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: darz-metrics
+  cancel-in-progress: false
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Generate GitHub metrics
+        uses: lowlighter/metrics@65836723097537a54cd8eb90f61839426b4266b6 # v3.34
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          committer_token: ${{ github.token }}
+          user: haidaralif-24
+          filename: github-metrics.svg
+          template: classic
+          config_timezone: Asia/Jakarta
+          config_display: regular
+          config_animations: "no"
+          base: activity, repositories
+          base_indepth: "no"
+          plugin_isocalendar: "yes"
+          plugin_isocalendar_duration: full-year
+          plugin_languages: "yes"
+          plugin_languages_limit: 6
+          plugin_languages_details: percentage
+          plugin_languages_sections: most-used
+          plugin_languages_indepth: "no"
+          plugin_languages_skipped: haidaralif-24/haidaralif-24
+          extras_css: |
+            h2, h3 {
+              color: #d97706 !important;
+            }
+            @media (prefers-color-scheme: dark) {
+              h2, h3 {
+                color: #f59e0b !important;
+              }
+            }
+          output_action: commit
+          committer_branch: main
+          committer_message: "chore: refresh DARZ metrics"
