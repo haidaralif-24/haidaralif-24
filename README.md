@@ -24,7 +24,7 @@
 ❯ whoami
 
 name        : Haidar Ali Fawwaz Nasirodin
-education   : IB Diploma Programme
+education   : IB Diploma Programme — Global Darussalam Academy
 interests   : Systems Programming, Backend, AI
               and Developer Tooling
 community   : Ingenium Society
