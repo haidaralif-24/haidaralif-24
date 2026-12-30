@@ -1,137 +1,59 @@
-
 <div align="center">
 
-# D A R Z &nbsp; B I T S
+# DARZ BITS
 
-`Computing... one bit at a time.`
+`Computing... One bit at a time`
 
-### Haidar Ali Fawwaz Nasirodin
-
-**Student Developer · Systems & Backend · Engineering**
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-F59E0B?style=flat-square&logo=firefoxbrowser&logoColor=black)](https://haidaralif.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-161B22?style=flat-square&logo=linkedin&logoColor=F59E0B)](https://www.linkedin.com/in/haidaralif)
-[![X](https://img.shields.io/badge/X-161B22?style=flat-square&logo=x&logoColor=F59E0B)](https://x.com/Haidaralif24)
-[![Email](https://img.shields.io/badge/Email-161B22?style=flat-square&logo=gmail&logoColor=F59E0B)](mailto:haidaralifawwaz@gmail.com)
+**Independent Student Engineer | Systems, Backend & AI**
 
 </div>
-
----
 
 ## 01 / WHOAMI
 
-```text
-❯ whoami
+I’m Haidar, also known as **Dadarzz**. I’m an IB Diploma student in Indonesia. I build websites, apps and backend services for clients through Darz Bits.
 
-name        : Haidar Ali Fawwaz Nasirodin
-education   : IB Diploma Programme — Global Darussalam Academy
-interests   : Systems Programming, Backend, AI
-              and Developer Tooling
-community   : Ingenium Society
-environment : macOS / Linux
-editor      : Neovim / Zed
-status      : Learning & Building
+My own projects often start with a question. Can a microcontroller tell a story offline? What does a robot’s sensor data look like as it turns a corner?
 
-❯ _
-```
-
-I'm an independently learning student developer interested
-in understanding how computers work, from low-level systems
-to practical software applications.
-
-Although my school doesn't offer Computer Science, I pursue
-it through independent study, engineering projects, open-source
-development, and experimentation.
-
-I enjoy building lightweight, purposeful software that solves
-real problems for both developers and everyday users.
-
----
+[![See my work](https://img.shields.io/badge/See_my_work-F59E0B?style=flat-square&logo=firefoxbrowser&logoColor=black)](https://darzbits.my.id/)
+[![Email me about a project](https://img.shields.io/badge/Email_me_about_a_project-161B22?style=flat-square&logo=gmail&logoColor=F59E0B)](mailto:darzbits.dev@gmail.com)
 
 ## 02 / SELECTED PROJECTS
 
-| Project | Description |
-| :--- | :--- |
-| [cc-router](https://github.com/haidaralif-24/cc-router) | A lightweight local API gateway for managing Anthropic-compatible API keys. |
-| [RilStream](https://github.com/haidaralif-24/RilStream) | Real-time robot sensor telemetry with a Rust host library and web dashboard. |
-| [Pagebox](https://github.com/haidaralif-24/page-box) | A cross-platform desktop workspace for organizing and rendering HTML notes. |
-| [tick](https://github.com/haidaralif-24/tick-profiler) | A zero-dependency runtime and memory profiler for macOS. |
+### [Mini-Trits](https://github.com/Ingenium-Society/Mini-Trits-ESP32-Inference)
 
-### Currently Building
+I got an ESP32-S3 to generate stories offline using a [1.77 MB model file](https://github.com/Ingenium-Society/Mini-Trits-ESP32-Inference/blob/main/models/export_results.json). For this individual project at Ingenium Society, I trained and quantized the language model with Claude’s help.
 
-- **DARZ BITS Portfolio** — An interactive, Linux-inspired
-  desktop experience for exploring my work.
-- **Ingenium Society** — Building a student-led engineering
-  community and developing practical engineering projects.
+### [RilStream](https://github.com/haidaralif-24/RilStream)
 
----
+I built a Rust dashboard that plots live sensor readings and saves them to CSV. I used it to record six test runs on a physical robot.
 
-## 03 / TOOLCHAIN
+### [DRouter](https://github.com/haidaralif-24/Drouter)
 
-### Languages
+I built a Go gateway that lets AI agents use several cloud providers through one OpenAI-compatible endpoint. I can choose which models each agent sees.
 
-![Rust](https://img.shields.io/badge/Rust-161B22?style=for-the-badge&logo=rust&logoColor=F59E0B)
-![Go](https://img.shields.io/badge/Go-161B22?style=for-the-badge&logo=go&logoColor=F59E0B)
-![Python](https://img.shields.io/badge/Python-161B22?style=for-the-badge&logo=python&logoColor=F59E0B)
-![C++](https://img.shields.io/badge/C%2B%2B-161B22?style=for-the-badge&logo=cplusplus&logoColor=F59E0B)
-![TypeScript](https://img.shields.io/badge/TypeScript-161B22?style=for-the-badge&logo=typescript&logoColor=F59E0B)
+## 03 / CLIENT WORK
 
-### Development Environment
+I build desktop and Android apps, APIs, automation tools and AI integrations, and I offer technical consulting separately.
 
-![Linux](https://img.shields.io/badge/Linux-161B22?style=for-the-badge&logo=linux&logoColor=F59E0B)
-![macOS](https://img.shields.io/badge/macOS-161B22?style=for-the-badge&logo=apple&logoColor=F59E0B)
-![Neovim](https://img.shields.io/badge/Neovim-161B22?style=for-the-badge&logo=neovim&logoColor=F59E0B)
-![Git](https://img.shields.io/badge/Git-161B22?style=for-the-badge&logo=git&logoColor=F59E0B)
-![Zsh](https://img.shields.io/badge/Zsh-161B22?style=for-the-badge&logo=gnubash&logoColor=F59E0B)
-![Zed](https://img.shields.io/badge/Zed-161B22?style=for-the-badge&logo=zedindustries&logoColor=F59E0B)
+I often use AI coding agents to develop applications. I define the requirements, review the code and test the result.
 
----
+I work remotely worldwide and welcome paid internships and research collaborations.
 
-## 04 / COMMUNITY
+[Email me](mailto:darzbits.dev@gmail.com) with what you want to build, who will use it and your timeline.
 
-### [Ingenium Society](https://github.com/Ingenium-Society)
+## 04 / COMMUNITY & TOOLS
 
-**Vice Leader & Head of Software and AI Engineering**
+I co-founded [Ingenium Society](https://github.com/Ingenium-Society), where I lead AI and software engineering and mentor students. I built [find-sh](https://github.com/Ingenium-Society/find-sh) so beginners can [practice terminal commands in a browser](https://find-sh.vercel.app/).
 
-A student-led engineering community focused on learning
-through research, experimentation, prototyping, and
-collaboration.
+**Languages** · Rust · Go · Python · C++ · TypeScript
 
-My involvement includes curriculum development, technical
-mentoring, and software engineering projects.
+[Quick-Bits](https://quick.darzbits.my.id/) · [DarzOS](https://os.darzbits.my.id/) · [Project archive](https://github.com/darz-history)
 
----
-
-## 05 / GITHUB ACTIVITY
-
-<div align="center">
+<details>
+<summary>GitHub activity and language stats</summary>
 
 <img src="./github-metrics.svg" alt="GitHub activity, contribution calendar and language metrics" width="480" />
 
-<sub>Updated daily via GitHub Actions · Powered by <a href="https://github.com/lowlighter/metrics">Metrics</a></sub>
+<sub>Generated by <a href="https://github.com/lowlighter/metrics">Metrics</a> via GitHub Actions</sub>
 
-</div>
-
----
-
-## 06 / THE ARCHIVE
-
-### [DARZ HISTORY ↗](https://github.com/darz-history)
-
-A collection of earlier experiments, academic projects,
-discontinued ideas, and milestones from my development journey.
-
-Not everything I build becomes a finished product, but
-everything I build contributes to what I learn.
-
-[![Explore Archive](https://img.shields.io/badge/Explore_the_Archive-161B22?style=for-the-badge&logo=github&logoColor=F59E0B)](https://github.com/darz-history)
-
-<div align="center">
-
-`[ SYSTEM ONLINE ]`
-
-**DARZ BITS**
-
-*Computing... one bit at a time.*
-
-</div>
+</details>
