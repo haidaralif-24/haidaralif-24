@@ -10,7 +10,7 @@
 
 ## 01 / WHOAMI
 
-I’m Haidar, also known as **Dadarzz**. I’m an IB Diploma student in Indonesia. I build websites, apps and backend services for clients through Darz Bits.
+I’m Haidar, also known as **Dadarzz**. I’m an IB Diploma student at Global Darussalam Academy in Indonesia. I expect to graduate in May 2028. I build websites, apps and backend services for clients through Darz Bits.
 
 My own projects often start with a question. Can a microcontroller tell a story offline? What does a robot’s sensor data look like as it turns a corner?
 
@@ -27,9 +27,9 @@ I got an ESP32-S3 to generate stories offline using a [1.77 MB model file](https
 
 I built a Rust dashboard that plots live sensor readings and saves them to CSV. I used it to record six test runs on a physical robot.
 
-### [DRouter](https://github.com/haidaralif-24/Drouter)
+### [D’Kernel](https://github.com/haidaralif-24/DKernel)
 
-I built a Go gateway that lets AI agents use several cloud providers through one OpenAI-compatible endpoint. I can choose which models each agent sees.
+I built a Rust runtime that runs each plugin in a separate process. The runtime and its plugins exchange messages through standard input and output.
 
 ## 03 / CLIENT WORK
 
@@ -45,9 +45,9 @@ I work remotely worldwide and welcome paid internships and research collaboratio
 
 I co-founded [Ingenium Society](https://github.com/Ingenium-Society), where I lead AI and software engineering and mentor students. I built [find-sh](https://github.com/Ingenium-Society/find-sh) so beginners can [practice terminal commands in a browser](https://find-sh.vercel.app/).
 
-**Languages** · Rust · Go · Python · C++ · TypeScript
+**Languages** · Rust · Python · TypeScript · C++ · Go
 
-[Quick-Bits](https://quick.darzbits.my.id/) · [DarzOS](https://os.darzbits.my.id/) · [Project archive](https://github.com/darz-history)
+[CV (PDF)](https://os.darzbits.my.id/cv/Haidar-Nasirodin-CV.pdf) · [Quick-Bits](https://quick.darzbits.my.id/) · [DarzOS](https://os.darzbits.my.id/) · [Project archive](https://github.com/darz-history)
 
 <details>
 <summary>GitHub activity and language stats</summary>
